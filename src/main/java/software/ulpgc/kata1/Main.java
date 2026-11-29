@@ -4,7 +4,7 @@ import java.time.LocalDate;
 
 public class Main {
     public static void main(String[] args) {
-        Person person = new Person("Ana", LocalDate.of(2002, 5, 14));
-        System.out.println(person.name() + " (" + person.birthDate() + ") - Age: " + person.currentAge());
+        Task task = new Task("Finish kata1 repetition 2", LocalDate.now().minusDays(1));
+        System.out.println(task.title() + " | Due: " + task.dueDate() + " | Overdue: " + task.isOverdue());
     }
 }
