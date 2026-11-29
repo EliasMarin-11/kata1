@@ -19,7 +19,7 @@ public class Student {
         return name;
     }
 
-    public double grade() {
+    public double currentGrade() {
         return grade;
     }
 
