@@ -26,7 +26,7 @@ public class Person {
         return birthDate;
     }
 
-    public int age() {
+    public int currentAge() {
         return Period.between(birthDate, LocalDate.now()).getYears();
     }
 }
