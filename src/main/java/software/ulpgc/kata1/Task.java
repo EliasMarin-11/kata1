@@ -25,7 +25,7 @@ public class Task {
         return dueDate;
     }
 
-    public boolean isOverdue() {
+    public boolean hasExpired() {
         return LocalDate.now().isAfter(dueDate);
     }
 }
