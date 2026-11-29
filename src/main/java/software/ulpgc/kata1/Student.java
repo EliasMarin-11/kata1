@@ -5,7 +5,13 @@ public class Student {
     private final double grade;
 
     public Student(String name, double grade) {
-        this.name = name;
+        if (name == null || name.isBlank()) {
+            throw new IllegalArgumentException("Student name must not be null or blank");
+        }
+        if (grade < 0.0 || grade > 10.0) {
+            throw new IllegalArgumentException("Grade must be between 0.0 and 10.0");
+        }
+        this.name = name.trim();
         this.grade = grade;
     }
 
@@ -18,6 +24,6 @@ public class Student {
     }
 
     public boolean hasPassed() {
-        return false;
+        return grade >= 5.0;
     }
 }
