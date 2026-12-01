@@ -94,4 +94,4 @@ Revisa que la compilación finalice sin errores, que la salida por consola sea l
 
 * **Verificación técnica y de clonado limpio:** se comprobó la compilación con Maven (`mvn clean compile`), la ejecución desde consola (`java -cp target/classes software.ulpgc.kata1.Main`) y desde IntelliJ IDEA, así como el clonado y compilación en un directorio externo verificando la ausencia de artefactos (`target/`, `out/`, `build/`, `bin/`, `*.class`, `*.jar`, `*.war`, `*.zip`, `*.exe`, `*.log`), rutas absolutas personales y credenciales.
 * **Práctica en el IDE, depuración y refactorización:** se utilizaron atajos de teclado habituales del IDE para navegar y ejecutar con agilidad, *breakpoints* para inspeccionar variables durante la construcción/validación y el cálculo derivado, y refactorizaciones asistidas como el renombrado seguro de símbolos.
-* **Vídeo explicativo:** Pendiente de enlace (en preparación — duración máxima: 7 minutos).
+* **Vídeo explicativo:** https://drive.google.com/file/d/1gM2zmCfHbBzvpE7YktOj9pSanHjhzxHC/view?usp=drive_link.
